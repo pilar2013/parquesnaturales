@@ -1,0 +1,104 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo degradado más rico */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #2e7d32, #66bb6a, #4fc3f7, #81d4fa);
+    background-size: 300% 300%;
+    animation: fondoAnimado 12s ease infinite;
+    color: #2c3e50;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Animación suave del fondo */
+@keyframes fondoAnimado {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Contenedor principal */
+main {
+    max-width: 1000px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(6px);
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2.2em;
+    color: #1b5e20;
+}
+
+/* Párrafos */
+p {
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+/* Galería */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+/* Tarjetas */
+.tarjeta {
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+    transition: all 0.35s ease;
+    background: linear-gradient(145deg, #ffffff, #f0f0f0);
+}
+
+/* Hover más llamativo */
+.tarjeta:hover {
+    transform: scale(1.05) rotate(0.5deg);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* Imágenes */
+.tarjeta img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.mapa {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.mapa h2 {
+    margin-bottom: 15px;
+    color: #1b5e20;
+}
+
+.mapa iframe {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+html {
+    scroll-behavior: smooth;
+}
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 35px;
+    padding: 15px;
+    font-size: 14px;
+    color: #ffffff;
+}
+
